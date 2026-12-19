@@ -45,3 +45,6 @@ StudyBuddy/
 Poola Pallavi
 
 B.Tech – Artificial Intelligence and Data Science
+## Application Screenshot
+
+![StudyBuddy Dashboard](dashboard.png)

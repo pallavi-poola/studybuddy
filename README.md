@@ -50,4 +50,4 @@ B.Tech – Artificial Intelligence and Data Science
 ![StudyBuddy Dashboard](dashboard.png)
 ## Live Demo
 
-[Open StudyBuddy Application](PASTE_YOUR_STREAMLIT_URL_HERE)
+[Open StudyBuddy Application](https://studybuddy-pallavi.streamlit.app/**?utm_source=chatgpt.com)

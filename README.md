@@ -48,3 +48,6 @@ B.Tech – Artificial Intelligence and Data Science
 ## Application Screenshot
 
 ![StudyBuddy Dashboard](dashboard.png)
+## Live Demo
+
+[Open StudyBuddy Application](PASTE_YOUR_STREAMLIT_URL_HERE)
